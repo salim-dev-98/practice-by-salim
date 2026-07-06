@@ -1113,9 +1113,9 @@ img {
 }
 
 .local-guide-row {
-  display: flex;
-  align-items: center;
+  align-items: start;
   gap: 8.75vw;
+  display: flex;
 }
 
 .local-guide-photo {
